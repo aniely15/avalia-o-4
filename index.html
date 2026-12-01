@@ -1,0 +1,456 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VOLT PC - Computadores, PCs Gamer e periféricos com alto desempenho.">
+    <title>VOLT PC | Performance sem limites</title>
+
+    <!-- Fonte do Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="header">
+        <div class="container header-content">
+
+            <a href="#inicio" class="logo">
+                VOLT<span>PC</span>
+                <div class="logo-light"></div>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+                ☰
+            </button>
+
+            <nav class="nav" id="nav">
+                <a href="#inicio">Início</a>
+                <a href="#categorias">Categorias</a>
+                <a href="#produtos">Produtos</a>
+                <a href="#montagem">Monte seu PC</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+            <button class="cart-button" id="openCart">
+                🛒 Carrinho
+                <span id="cartCount">0</span>
+            </button>
+
+        </div>
+    </header>
+
+    <!-- HERO / BANNER PRINCIPAL -->
+    <main>
+
+        <section class="hero" id="inicio">
+            <div class="container hero-content">
+
+                <div class="hero-text">
+                    <span class="tag">TECNOLOGIA • PERFORMANCE • INOVAÇÃO</span>
+
+                    <h1>SEU PRÓXIMO<br>
+                        <span>LEVEL</span> COMEÇA AQUI.
+                    </h1>
+
+                    <p>
+                        Equipamentos de alto desempenho para quem não aceita
+                        limites. Encontre o setup ideal para jogar, criar e evoluir.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#produtos" class="btn btn-primary">
+                            Explorar produtos ↗
+                        </a>
+
+                        <a href="#montagem" class="btn btn-outline">
+                            Montar meu PC
+                        </a>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div>
+                            <strong>+500</strong>
+                            <small>Produtos</small>
+                        </div>
+
+                        <div>
+                            <strong>100%</strong>
+                            <small>Performance</small>
+                        </div>
+
+                        <div>
+                            <strong>24h</strong>
+                            <small>Atendimento</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1000&q=85"
+                        alt="Computador gamer com iluminação RGB">
+                    <div class="image-label">
+                        <span class="status-dot"></span>
+                        POWER YOUR GAME
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CATEGORIAS -->
+        <section class="categories section" id="categorias">
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="tag">EXPLORE</span>
+                        <h2>Encontre seu <span>equipamento</span></h2>
+                    </div>
+
+                    <p>Do setup completo ao último detalhe.</p>
+                </div>
+
+                <div class="category-grid">
+
+                    <a href="#produtos" class="category-card">
+                        <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=600&q=80" alt="Computador Gamer">
+                        <div class="category-info">
+                            <h3>PC Gamer</h3>
+                            <span>Ver equipamentos ↗</span>
+                        </div>
+                    </a>
+
+                    <a href="#produtos" class="category-card">
+                        <img src="https://images.unsplash.com/photo-1593062096033-9a26b09da705?auto=format&fit=crop&w=600&q=80" alt="Monitor para computador">
+                        <div class="category-info">
+                            <h3>Monitores</h3>
+                            <span>Ver equipamentos ↗</span>
+                        </div>
+                    </a>
+
+                    <a href="#produtos" class="category-card">
+                        <img src="https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?auto=format&fit=crop&w=600&q=80" alt="Teclado gamer">
+                        <div class="category-info">
+                            <h3>Periféricos</h3>
+                            <span>Ver equipamentos ↗</span>
+                        </div>
+                    </a>
+
+                    <a href="#produtos" class="category-card">
+                        <img src="https://images.unsplash.com/photo-1600861194942-f883de0dfe96?auto=format&fit=crop&w=600&q=80" alt="Componentes de computador">
+                        <div class="category-info">
+                            <h3>Componentes</h3>
+                            <span>Ver equipamentos ↗</span>
+                        </div>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- PRODUTOS -->
+        <section class="products section" id="produtos">
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="tag">SELEÇÃO VOLT</span>
+                        <h2>Produtos em <span>destaque</span></h2>
+                    </div>
+
+                    <p>Performance que faz a diferença.</p>
+                </div>
+
+                <div class="product-grid">
+
+                    <!-- PRODUTO 1 -->
+                    <article class="product-card">
+                        <div class="product-image">
+                            <span class="product-badge">DESTAQUE</span>
+                            <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=700&q=80" alt="PC Gamer VOLT Storm">
+                        </div>
+
+                        <div class="product-info">
+                            <span class="product-category">COMPUTADOR GAMER</span>
+                            <h3>VOLT Storm</h3>
+                            <p>Ryzen 5 • RTX • 16GB RAM</p>
+
+                            <div class="price">
+                                <small>R$</small> 4.599,90
+                            </div>
+
+                            <button class="add-cart"
+                                data-name="VOLT Storm"
+                                data-price="4599.90">
+                                Adicionar ao carrinho +
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- PRODUTO 2 -->
+                    <article class="product-card">
+                        <div class="product-image">
+                            <span class="product-badge">NOVO</span>
+                            <img src="https://images.unsplash.com/photo-1593062096033-9a26b09da705?auto=format&fit=crop&w=700&q=80" alt="Monitor VOLT Vision">
+                        </div>
+
+                        <div class="product-info">
+                            <span class="product-category">MONITOR</span>
+                            <h3>VOLT Vision 27</h3>
+                            <p>27 polegadas • Alta definição</p>
+
+                            <div class="price">
+                                <small>R$</small> 1.299,90
+                            </div>
+
+                            <button class="add-cart"
+                                data-name="VOLT Vision 27"
+                                data-price="1299.90">
+                                Adicionar ao carrinho +
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- PRODUTO 3 -->
+                    <article class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?auto=format&fit=crop&w=700&q=80" alt="Teclado VOLT Strike">
+                        </div>
+
+                        <div class="product-info">
+                            <span class="product-category">TECLADO GAMER</span>
+                            <h3>VOLT Strike</h3>
+                            <p>Teclado mecânico • RGB</p>
+
+                            <div class="price">
+                                <small>R$</small> 249,90
+                            </div>
+
+                            <button class="add-cart"
+                                data-name="VOLT Strike"
+                                data-price="249.90">
+                                Adicionar ao carrinho +
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- PRODUTO 4 -->
+                    <article class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1600861194942-f883de0dfe96?auto=format&fit=crop&w=700&q=80" alt="Mouse VOLT Pulse">
+                        </div>
+
+                        <div class="product-info">
+                            <span class="product-category">MOUSE GAMER</span>
+                            <h3>VOLT Pulse</h3>
+                            <p>Precisão • Design ergonômico</p>
+
+                            <div class="price">
+                                <small>R$</small> 159,90
+                            </div>
+
+                            <button class="add-cart"
+                                data-name="VOLT Pulse"
+                                data-price="159.90">
+                                Adicionar ao carrinho +
+                            </button>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- MONTE SEU PC -->
+        <section class="build-section section" id="montagem">
+            <div class="container build-content">
+
+                <div class="build-text">
+                    <span class="tag">PROJETO PERSONALIZADO</span>
+
+                    <h2>O setup dos seus sonhos.<br>
+                        <span>Montado do seu jeito.</span>
+                    </h2>
+
+                    <p>
+                        Escolha suas peças, defina seu estilo e conte com
+                        nossa equipe para encontrar a configuração perfeita
+                        para seu orçamento e necessidade.
+                    </p>
+
+                    <a href="#contato" class="btn btn-primary">
+                        Solicitar configuração ↗
+                    </a>
+                </div>
+
+                <div class="build-image">
+                    <img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1000&q=85" alt="Setup gamer personalizado">
+                </div>
+
+            </div>
+        </section>
+
+        <!-- BENEFÍCIOS -->
+        <section class="benefits section">
+            <div class="container">
+
+                <div class="section-heading centered">
+                    <div>
+                        <span class="tag">POR QUE VOLT PC?</span>
+                        <h2>Comprar melhor. <span>Jogar mais.</span></h2>
+                    </div>
+                </div>
+
+                <div class="benefit-grid">
+
+                    <article class="benefit-card">
+                        <div class="benefit-icon">⚡</div>
+                        <h3>Alta performance</h3>
+                        <p>Equipamentos selecionados para entregar o máximo de desempenho.</p>
+                    </article>
+
+                    <article class="benefit-card">
+                        <div class="benefit-icon">🛡</div>
+                        <h3>Compra segura</h3>
+                        <p>Uma experiência de compra simples, transparente e confiável.</p>
+                    </article>
+
+                    <article class="benefit-card">
+                        <div class="benefit-icon">🎧</div>
+                        <h3>Suporte especializado</h3>
+                        <p>Ajuda para encontrar os componentes ideais para seu setup.</p>
+                    </article>
+
+                    <article class="benefit-card">
+                        <div class="benefit-icon">🚀</div>
+                        <h3>Seu próximo nível</h3>
+                        <p>Produtos para jogar, trabalhar, estudar e criar.</p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTATO -->
+        <section class="contact section" id="contato">
+            <div class="container contact-content">
+
+                <div class="contact-text">
+                    <span class="tag">FALE COM A VOLT</span>
+                    <h2>Vamos montar seu <span>próximo setup?</span></h2>
+
+                    <p>
+                        Tem dúvidas ou precisa de ajuda para escolher?
+                        Envie sua mensagem e nossa equipe entrará em contato.
+                    </p>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+
+                    <div class="form-group">
+                        <label for="name">Seu nome</label>
+                        <input type="text" id="name" name="name"
+                            placeholder="Digite seu nome" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Seu e-mail</label>
+                        <input type="email" id="email" name="email"
+                            placeholder="Digite seu e-mail" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Assunto</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Selecione um assunto</option>
+                            <option>Comprar um computador</option>
+                            <option>Montar um PC personalizado</option>
+                            <option>Produtos e periféricos</option>
+                            <option>Suporte</option>
+                            <option>Outros</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Mensagem</label>
+                        <textarea id="message" name="message" rows="4"
+                            placeholder="Como podemos ajudar?" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary form-button">
+                        Enviar mensagem ↗
+                    </button>
+
+                </form>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <div class="footer-brand">
+                <a href="#inicio" class="logo">VOLT<span>PC</span></a>
+                <p>Performance sem limites.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#inicio">Início</a>
+                <a href="#produtos">Produtos</a>
+                <a href="#montagem">Montagem</a>
+                <a href="#contato">Contato</a>
+            </div>
+
+            <p class="copyright">
+                © 2026 VOLT PC — Projeto acadêmico de Web Design.
+            </p>
+
+        </div>
+    </footer>
+
+    <!-- MODAL DO CARRINHO -->
+    <div class="modal-overlay" id="cartModal">
+        <div class="modal">
+
+            <div class="modal-header">
+                <h2>Meu carrinho</h2>
+                <button class="close-modal" id="closeCart" aria-label="Fechar carrinho">×</button>
+            </div>
+
+            <div id="cartItems" class="cart-items">
+                <p class="empty-cart">Seu carrinho está vazio.</p>
+            </div>
+
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total</span>
+                    <strong id="cartTotal">R$ 0,00</strong>
+                </div>
+
+                <button class="btn btn-primary checkout-button" id="checkout">
+                    Finalizar pedido
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- AVISO / TOAST -->
+    <div class="toast" id="toast"></div>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
